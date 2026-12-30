@@ -1,431 +1,11 @@
 {
-  "updated_at": "2026-12-29T02:19:27",
+  "updated_at": "2026-12-30T00:24:56",
   "range": {
-    "start": "2026-12-29",
-    "end": "2027-03-29"
+    "start": "2026-12-30",
+    "end": "2027-03-30"
   },
-  "count": 661,
+  "count": 687,
   "events": [
-    {
-      "id": "408872",
-      "title": "[우리동네 MG갤러리] 문세희 작가 《물의 안쪽 - Inside the Watwer》",
-      "type": "전시",
-      "service_type": "전시",
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-29",
-      "region": "경기도",
-      "city": "화성시",
-      "place": "MG화성새마을금고 우리동네 MG갤러리",
-      "source": "culture"
-    },
-    {
-      "id": "412162",
-      "title": "JCC 건축탐방 - 안도 타다오 건축을 읽다",
-      "type": "교육/체험",
-      "service_type": "교육/체험",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "",
-      "source": "culture"
-    },
-    {
-      "id": "412225",
-      "title": "자연의 숨결, 흔적의 미학展",
-      "type": "전시",
-      "service_type": "전시",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "갤러리 일호",
-      "source": "culture"
-    },
-    {
-      "id": "413514",
-      "title": "성지윤·정주원 《JOY COY BOY TOY》",
-      "type": "전시",
-      "service_type": "전시",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "영등포구",
-      "place": "아케이드서울 [문래]",
-      "source": "culture"
-    },
-    {
-      "id": "413718",
-      "title": "Grass Kaleidoscope",
-      "type": "전시",
-      "service_type": "전시",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "두루아트스페이스",
-      "source": "culture"
-    },
-    {
-      "id": "409624",
-      "title": "INFINITE COORDINATE - 무한 좌표",
-      "type": "전시",
-      "service_type": "전시",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-29",
-      "region": "대구광역시",
-      "city": "동구",
-      "place": "소요 갤러리",
-      "source": "culture"
-    },
-    {
-      "id": "410491",
-      "title": "우석훈 코미디 단편선",
-      "type": "연극",
-      "service_type": "공연",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "씨어터조이 (구. 마당세실극장)",
-      "source": "culture"
-    },
-    {
-      "id": "410011",
-      "title": "매끄러움에서 '난잡함'으로: 가치가 이끄는 기술을 향하여",
-      "type": "교육/체험",
-      "service_type": "교육/체험",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "중구",
-      "place": "",
-      "source": "culture"
-    },
-    {
-      "id": "411003",
-      "title": "[서울 종로] 파인 다이닝: 아버지의 식탁",
-      "type": "연극",
-      "service_type": "공연",
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "반쥴",
-      "source": "culture"
-    },
-    {
-      "id": "413034",
-      "title": "뉴서울파크 젤리장수 대학살",
-      "type": "연극",
-      "service_type": "공연",
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "강북구",
-      "place": "서울문화예술교육센터 강북 예술당솔샘(2F)",
-      "source": "culture"
-    },
-    {
-      "id": "414104",
-      "title": "(사)백합예술단 정기공연",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "국립국악원 예악당",
-      "source": "culture"
-    },
-    {
-      "id": "410776",
-      "title": "2026 송년음악회: KBS교향악단 & 백건우",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "강동구",
-      "place": "강동아트센터 대극장 한강",
-      "source": "culture"
-    },
-    {
-      "id": "410963",
-      "title": "[대구] 김혜령 바이올린 리사이틀: 바람이 되는 시간 (앙리 베르그송에게)",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "대구광역시",
-      "city": "수성구",
-      "place": "수성아트피아 소극장",
-      "source": "culture"
-    },
-    {
-      "id": "413565",
-      "title": "[대구] 대구플루트앙상블 제3회 정기연주회: 겨울이야기",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "대구광역시",
-      "city": "중구",
-      "place": "대구콘서트하우스",
-      "source": "culture"
-    },
-    {
-      "id": "409903",
-      "title": "[대구] 청춘사운드콘서트",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "대구광역시",
-      "city": "남구",
-      "place": "대덕문화전당",
-      "source": "culture"
-    },
-    {
-      "id": "411392",
-      "title": "[대구] 칸티쿰 노붐 미션콰이어 송년음악회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "대구광역시",
-      "city": "중구",
-      "place": "대구콘서트하우스 그랜드홀",
-      "source": "culture"
-    },
-    {
-      "id": "409899",
-      "title": "[대전] 유벨톤심포니오케스트라 송년음악회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "대전광역시",
-      "city": "서구",
-      "place": "대전예술의전당 아트홀",
-      "source": "culture"
-    },
-    {
-      "id": "409952",
-      "title": "[대전] 제5회 케이챔버오케스트라 정기연주회: 송년음악회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "대전광역시",
-      "city": "서구",
-      "place": "대전시립연정국악원 작은마당",
-      "source": "culture"
-    },
-    {
-      "id": "409900",
-      "title": "[부산] 이음음악회 시리즈 Ⅱ. 우리동네 송년음악회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "부산광역시",
-      "city": "수영구",
-      "place": "엘림아트홀 성악연구소 9F",
-      "source": "culture"
-    },
-    {
-      "id": "411388",
-      "title": "[성남] 제3회 소뇨필하모닉오케스트라 정기연주회: FROM THE NEW WORLD",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "경기도",
-      "city": "성남시",
-      "place": "성남아트센터 콘서트홀",
-      "source": "culture"
-    },
-    {
-      "id": "410855",
-      "title": "[안동] 2026 송년음악회 : 스텔라 오디세이 - 별빛을 따라 떠나는 음악의 여정",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "경상북도",
-      "city": "안동시",
-      "place": "안동문화예술의전당 웅부홀",
-      "source": "culture"
-    },
-    {
-      "id": "413695",
-      "title": "[안양] 2026 송년음악회 '겨울의 여운' 민우혁 x 유리아 x 조형균",
-      "type": "뮤지컬/오페라",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "경기도",
-      "city": "안양시",
-      "place": "안양아트센터 관악홀",
-      "source": "culture"
-    },
-    {
-      "id": "412652",
-      "title": "[영천] 송년음악회: 아듀 2026",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "경상북도",
-      "city": "영천시",
-      "place": "영천시민회관 스타홀",
-      "source": "culture"
-    },
-    {
-      "id": "409906",
-      "title": "[울산] 아트 온 스크린, 백조의 호수 (영상화)",
-      "type": "무용/발레",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "울산광역시",
-      "city": "중구",
-      "place": "울산중구문화의전당 함월홀(2층)",
-      "source": "culture"
-    },
-    {
-      "id": "413706",
-      "title": "[천안] 박다인 플루트 독주회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "충청남도",
-      "city": "천안시",
-      "place": "신불당아트센터 아트홀",
-      "source": "culture"
-    },
-    {
-      "id": "412773",
-      "title": "손혜미 피아노 독주회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "예술의전당 [서울] 인춘아트홀",
-      "source": "culture"
-    },
-    {
-      "id": "409452",
-      "title": "유예린 피아노 독주회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "용산구",
-      "place": "일신홀",
-      "source": "culture"
-    },
-    {
-      "id": "412455",
-      "title": "정영안 첼로 독주회: Classical Romance",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "예술의전당 [서울] 리사이틀홀",
-      "source": "culture"
-    },
-    {
-      "id": "409904",
-      "title": "제10회 서울컨템포콰이어 정기연주회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "세종문화회관 세종체임버홀",
-      "source": "culture"
-    },
-    {
-      "id": "412868",
-      "title": "제1회 금관풍류 정기연주회, Brass GALA 풍류회: 금관앙상블의 한해를 빛내는 가장 화려한 피날레",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "강북구",
-      "place": "꿈의숲아트센터 콘서트홀",
-      "source": "culture"
-    },
-    {
-      "id": "411301",
-      "title": "제3회 달문가야금연주단 정기연주회, 열 두 줄에 실어 나빌레라; 사계四季, 장단의 흐름",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "국립국악원 우면당",
-      "source": "culture"
-    },
-    {
-      "id": "413889",
-      "title": "카메라타 안티콰 서울이 전하는 바로크음악 나눔 송년음악회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "예술의전당 [서울] IBK기업은행챔버홀",
-      "source": "culture"
-    },
-    {
-      "id": "415163",
-      "title": "한국영상자료원 영화상영 <나홀로 집에 2 (4K)>",
-      "type": "교육/체험",
-      "service_type": "교육/체험",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "",
-      "place": "",
-      "source": "culture"
-    },
-    {
-      "id": "410475",
-      "title": "함신익과 심포니 송 마스터즈 시리즈 VIII <송년음악회 \"합창교향곡\">",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "예술의전당 [서울] 콘서트홀",
-      "source": "culture"
-    },
-    {
-      "id": "414969",
-      "title": "혜화동1번지 동인 페스티벌, 지역 대축제 폐막 행사: 지역으로 말해요!",
-      "type": "연극",
-      "service_type": "공연",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "연극실험실 혜화동1번지",
-      "source": "culture"
-    },
     {
       "id": "366524",
       "title": "삼청각 수요상설공연, 三淸: 삼청",
@@ -496,18 +76,6 @@
       "region": "제주특별자치도",
       "city": "제주시",
       "place": "",
-      "source": "culture"
-    },
-    {
-      "id": "412237",
-      "title": "ZAKHO 개인전 《HAPPY BOOM!》",
-      "type": "전시",
-      "service_type": "전시",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-30",
-      "region": "전북특별자치도",
-      "city": "전주시",
-      "place": "서신갤러리 별관",
       "source": "culture"
     },
     {
@@ -748,6 +316,438 @@
       "region": "서울특별시",
       "city": "종로구",
       "place": "아트센터 림 아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "411767",
+      "title": "2026 성동문화재단 송년콘서트: 고마웠어, 올해도!",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "성동구",
+      "place": "소월아트홀(성동문화회관)",
+      "source": "culture"
+    },
+    {
+      "id": "410494",
+      "title": "DSAC 문화나눔 프로젝트, 2026 아모르 콘서트 : DK(디셈버)",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "대구광역시",
+      "city": "달서구",
+      "place": "웃는얼굴아트센터",
+      "source": "culture"
+    },
+    {
+      "id": "410115",
+      "title": "KNCO와 함께하는 세종예술의전당 송년음악회: JUST BESIDE",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "세종특별자치시",
+      "city": "세종시",
+      "place": "세종예술의전당 대공연장",
+      "source": "culture"
+    },
+    {
+      "id": "415077",
+      "title": "PLAY & GROW 특강형 대담 AI시대, 예술교육의 힘",
+      "type": "교육/체험",
+      "service_type": "교육/체험",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "중랑구",
+      "place": "중랑청소년문화예술창작 2센터 멀티랩 A",
+      "source": "culture"
+    },
+    {
+      "id": "411191",
+      "title": "[고양] 조수미 세계무대 데뷔 40주년 기념공연: Continuum",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "경기도",
+      "city": "고양시",
+      "place": "고양아람누리 아람극장",
+      "source": "culture"
+    },
+    {
+      "id": "415188",
+      "title": "[대구] 김민희 플루트 독주회: The Art of Flute",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "대구광역시",
+      "city": "중구",
+      "place": "대구콘서트하우스",
+      "source": "culture"
+    },
+    {
+      "id": "411805",
+      "title": "[대구] 수성르네상스 프로젝트, 젊은 예술가 리사이틀 Ⅷ. 베이시스트 이기욱 리사이틀",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "대구광역시",
+      "city": "수성구",
+      "place": "수성아트피아",
+      "source": "culture"
+    },
+    {
+      "id": "411593",
+      "title": "[대전] 낭만주의 거장, 차이코프스키 ＆ 라흐마니노프",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "대전광역시",
+      "city": "서구",
+      "place": "대전예술의전당 아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "411745",
+      "title": "[부산] 김창완밴드와 함께하는 송년음악회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "부산광역시",
+      "city": "해운대구",
+      "place": "해운대문화회관 해운홀",
+      "source": "culture"
+    },
+    {
+      "id": "413904",
+      "title": "[부산] 바리톤 윤오건 독창회: 슈베르트 겨울 나그네",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "부산광역시",
+      "city": "남구",
+      "place": "부산문화회관 챔버홀",
+      "source": "culture"
+    },
+    {
+      "id": "410916",
+      "title": "[부산] 호두까기인형",
+      "type": "무용/발레",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "부산광역시",
+      "city": "해운대구",
+      "place": "(재)영화의전당 하늘연극장",
+      "source": "culture"
+    },
+    {
+      "id": "412476",
+      "title": "[성남] 권마리 & 김화정 피아노 듀오 리사이틀",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "경기도",
+      "city": "성남시",
+      "place": "성남아트센터 앙상블씨어터",
+      "source": "culture"
+    },
+    {
+      "id": "412646",
+      "title": "[수원] 경기공연예술어워즈 대상작 앙코르 공연 <신아위 : ORDER IN CHAOS>",
+      "type": "무용/발레",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "경기도",
+      "city": "수원시",
+      "place": "경기아트센터",
+      "source": "culture"
+    },
+    {
+      "id": "413713",
+      "title": "[시흥] 시흥시음악협회와 시흥타임즈가 함께하는 송년자선음악회, 하모니 오브 러브",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "경기도",
+      "city": "시흥시",
+      "place": "시흥시청 늠내홀",
+      "source": "culture"
+    },
+    {
+      "id": "410986",
+      "title": "[여주] 웅산 데뷔 30주년 콘서트: Here’s To Life",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "경기도",
+      "city": "여주시",
+      "place": "세종국악당",
+      "source": "culture"
+    },
+    {
+      "id": "410343",
+      "title": "[울산] 예술의 전당 SAC on Screen: 리오 쿠오크만, 선우예권 & 홍콩필하모닉오케스트라 (영상화)",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "울산광역시",
+      "city": "북구",
+      "place": "울산북구문화예술회관 공연장",
+      "source": "culture"
+    },
+    {
+      "id": "413892",
+      "title": "[인천] 송도센트럴오케스트라 창단 10주년 기념음악회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "인천광역시",
+      "city": "부평구",
+      "place": "부평아트센터 해누리극장",
+      "source": "culture"
+    },
+    {
+      "id": "411687",
+      "title": "[창원] SUPER! 수요콘서트, 라포엠:2026 Epilogue",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "경상남도",
+      "city": "창원시",
+      "place": "3.15아트센터 대극장",
+      "source": "culture"
+    },
+    {
+      "id": "413711",
+      "title": "[포항] 김현철 x 이상민 서울재즈 스탠다드 Winter Drive",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "경상북도",
+      "city": "포항시",
+      "place": "오브레멘 [포항] 오브레멘 백야드",
+      "source": "culture"
+    },
+    {
+      "id": "415010",
+      "title": "故 윤윤석 20주기 헌정공연 <소리를 잇다> 知音之交",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "국립국악원 우면당",
+      "source": "culture"
+    },
+    {
+      "id": "411041",
+      "title": "김정은 피아노 독주회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "예술의전당 [서울] IBK기업은행챔버홀",
+      "source": "culture"
+    },
+    {
+      "id": "414030",
+      "title": "김혜림 바이올린 리사이틀",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "강남구",
+      "place": "스튜디오 바이탈 바이브",
+      "source": "culture"
+    },
+    {
+      "id": "410123",
+      "title": "뮤지컬 소현, 새벽을 연 자",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "강남구",
+      "place": "백암아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "405809",
+      "title": "바리톤 정 경 리사이틀 <Anti-Aging>",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "세종문화회관 세종체임버홀",
+      "source": "culture"
+    },
+    {
+      "id": "411528",
+      "title": "송영민 피아노 독주회: Canatabile Series Ⅳ",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "예술의전당 [서울] 리사이틀홀",
+      "source": "culture"
+    },
+    {
+      "id": "410502",
+      "title": "아듀 콘서트 with 포어스트만 콰르텟 x 백윤학",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "강남구",
+      "place": "거암아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "412674",
+      "title": "월간 피오레 12월, 서민수 아마추어 피아니스",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "피오레아트앤엔터(피오레움) 공연장",
+      "source": "culture"
+    },
+    {
+      "id": "414966",
+      "title": "제1회 STA 서울연극대상",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "성북구",
+      "place": "서울연극창작센터",
+      "source": "culture"
+    },
+    {
+      "id": "412526",
+      "title": "제2회 대한민국전통예인협회 정기연주, 잇다: 續",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "서울돈화문국악당",
+      "source": "culture"
+    },
+    {
+      "id": "413330",
+      "title": "제2회 유니세프 후원자 합창단 정기연주회: CARITAS",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "강북구",
+      "place": "꿈의숲아트센터 콘서트홀",
+      "source": "culture"
+    },
+    {
+      "id": "411887",
+      "title": "제833회 KBS교향악단 정기연주회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "예술의전당 [서울] 콘서트홀",
+      "source": "culture"
+    },
+    {
+      "id": "413174",
+      "title": "천필우 피아노 독주회 - 클라라 슈만·로베르트 슈만·브람스",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "예술의전당 [서울] 인춘아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "410184",
+      "title": "칸타빌레 클래식 기획연주회 33, 앙상블 결 송년음악회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "칸타빌레 클래식 아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "413531",
+      "title": "클라리네티스트 이한나 & 피아니스트 정은송, 우리에게 익숙한 음악, 조금은 새로운 이야기",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "마포구",
+      "place": "콘서트홀 나누",
+      "source": "culture"
+    },
+    {
+      "id": "415088",
+      "title": "한국영상자료원 영화상영 <아파트 열쇠를 빌려드립니다 (4K)>",
+      "type": "교육/체험",
+      "service_type": "교육/체험",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "",
+      "place": "",
+      "source": "culture"
+    },
+    {
+      "id": "415087",
+      "title": "한국영상자료원 영화상영 <해리가 샐리를 만났을 때 (4K)>",
+      "type": "교육/체험",
+      "service_type": "교육/체험",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "region": "서울특별시",
+      "city": "",
+      "place": "",
       "source": "culture"
     },
     {
@@ -1567,6 +1567,42 @@
       "source": "culture"
     },
     {
+      "id": "411024",
+      "title": "[구리] 박창근 장르 연말 콘서트: Good to See You",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-31",
+      "region": "경기도",
+      "city": "구리시",
+      "place": "구리아트홀 코스모스대극장",
+      "source": "culture"
+    },
+    {
+      "id": "411770",
+      "title": "창작뮤지컬 드리머스",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-31",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "세종문화회관 세종M씨어터",
+      "source": "culture"
+    },
+    {
+      "id": "415306",
+      "title": "[청주 갤러리 원] A관 홀씨 개인전 \"네 어깨에 얼굴을 묻는다\"",
+      "type": "전시",
+      "service_type": "전시",
+      "start_date": "2026-12-29",
+      "end_date": "2027-01-01",
+      "region": "충청북도",
+      "city": "청주시",
+      "place": "CGV청주(서문) 갤러리원 1층",
+      "source": "culture"
+    },
+    {
       "id": "408132",
       "title": "급식왕: 스마트폰이 사라졌다",
       "type": "연극",
@@ -1831,6 +1867,18 @@
       "source": "culture"
     },
     {
+      "id": "410990",
+      "title": "[여수] 어린이 마술쇼 자미의 마법구슬",
+      "type": "기타",
+      "service_type": "공연",
+      "start_date": "2026-11-21",
+      "end_date": "2027-01-03",
+      "region": "전라남도",
+      "city": "여수시",
+      "place": "상상플레이스 여순광점(여수 웅천 트리마제벨마레 2305호)",
+      "source": "culture"
+    },
+    {
       "id": "411803",
       "title": "최현우 30주년 기념 공연: LEGACY",
       "type": "기타",
@@ -1840,6 +1888,18 @@
       "region": "서울특별시",
       "city": "송파구",
       "place": "올림픽공원 우리금융아트홀(역도경기장)",
+      "source": "culture"
+    },
+    {
+      "id": "407538",
+      "title": "[서울 대학로] 호두까기인형",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2026-12-01",
+      "end_date": "2027-01-03",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "서연아트홀(구. 인아소극장)",
       "source": "culture"
     },
     {
@@ -2059,6 +2119,18 @@
       "source": "culture"
     },
     {
+      "id": "410290",
+      "title": "제2회 N뮤즈페스티벌, NEW 보이체크",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-03",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "나인진홀",
+      "source": "culture"
+    },
+    {
       "id": "415270",
       "title": "심건 개인전 《너는 잠시, 산이었다가》",
       "type": "전시",
@@ -2152,18 +2224,6 @@
       "region": "충청북도",
       "city": "청주시",
       "place": "충북문화재단",
-      "source": "culture"
-    },
-    {
-      "id": "413376",
-      "title": "겨울 속 봄 Ⅱ",
-      "type": "전시",
-      "service_type": "전시",
-      "start_date": "2026-12-12",
-      "end_date": "2027-01-09",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "호리아트스페이스",
       "source": "culture"
     },
     {
@@ -2323,6 +2383,18 @@
       "source": "culture"
     },
     {
+      "id": "410537",
+      "title": "[광명] 스크루지: 크리스마스의 기적",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-10",
+      "region": "경기도",
+      "city": "광명시",
+      "place": "소나무예술극장",
+      "source": "culture"
+    },
+    {
       "id": "414754",
       "title": "[창원] (당)신의 재판 2",
       "type": "연극",
@@ -2356,6 +2428,30 @@
       "region": "서울특별시",
       "city": "마포구",
       "place": "신한카드 판스퀘어",
+      "source": "culture"
+    },
+    {
+      "id": "415330",
+      "title": "[청주 갤러리 원] B관 곽멜 개인전 \"﻿별과 칼의 날갯짓 : Heart&Celebrate\"",
+      "type": "전시",
+      "service_type": "전시",
+      "start_date": "2026-12-29",
+      "end_date": "2027-01-10",
+      "region": "충청북도",
+      "city": "청주시",
+      "place": "CGV청주(서문) 갤러리원 1층",
+      "source": "culture"
+    },
+    {
+      "id": "411357",
+      "title": "너 하나만 보여",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-10",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "R&J씨어터(구. 연진아트홀)",
       "source": "culture"
     },
     {
@@ -2536,6 +2632,18 @@
       "region": "서울특별시",
       "city": "성동구",
       "place": "더 서울라이티움 (갤러리아포레) G층 전용관",
+      "source": "culture"
+    },
+    {
+      "id": "409901",
+      "title": "[인천] 스노우쇼",
+      "type": "기타",
+      "service_type": "공연",
+      "start_date": "2026-12-29",
+      "end_date": "2027-01-17",
+      "region": "인천광역시",
+      "city": "계양구",
+      "place": "인천어린이과학관 강당",
       "source": "culture"
     },
     {
@@ -3103,18 +3211,6 @@
       "source": "culture"
     },
     {
-      "id": "408198",
-      "title": "[서울 광진] 매직드로잉가족극 두들팝",
-      "type": "뮤지컬/오페라",
-      "service_type": "공연",
-      "start_date": "2026-12-11",
-      "end_date": "2027-01-31",
-      "region": "서울특별시",
-      "city": "광진구",
-      "place": "상상나라극장",
-      "source": "culture"
-    },
-    {
       "id": "414135",
       "title": "ACC 도서관 특별전《아시아의 겨울과 새해》",
       "type": "전시",
@@ -3184,18 +3280,6 @@
       "region": "서울특별시",
       "city": "강남구",
       "place": "광림아트센터 BBCH홀",
-      "source": "culture"
-    },
-    {
-      "id": "407006",
-      "title": "[대전] 딜리버리",
-      "type": "연극",
-      "service_type": "공연",
-      "start_date": "2026-12-05",
-      "end_date": "2027-02-08",
-      "region": "대전광역시",
-      "city": "서구",
-      "place": "이수아트홀 [대전]",
       "source": "culture"
     },
     {
@@ -3316,6 +3400,18 @@
       "region": "서울특별시",
       "city": "종로구",
       "place": "뮤지엄헤드",
+      "source": "culture"
+    },
+    {
+      "id": "415121",
+      "title": "[UNAW Gallery} 문소정 개인전 <As Falling Takes Shape>",
+      "type": "전시",
+      "service_type": "전시",
+      "start_date": "2026-12-30",
+      "end_date": "2027-02-13",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "UNAW Gallery",
       "source": "culture"
     },
     {
@@ -3583,6 +3679,18 @@
       "source": "culture"
     },
     {
+      "id": "409463",
+      "title": "의미는 그렇게 만들어진다",
+      "type": "전시",
+      "service_type": "전시",
+      "start_date": "2026-11-25",
+      "end_date": "2027-02-14",
+      "region": "경상남도",
+      "city": "창원시",
+      "place": "경남도립미술관",
+      "source": "culture"
+    },
+    {
       "id": "414753",
       "title": "2026 청주시립대청호미술관 전시지원 공모 선정전 《공동:선》",
       "type": "전시",
@@ -3616,6 +3724,18 @@
       "region": "서울특별시",
       "city": "종로구",
       "place": "예스24 스테이지",
+      "source": "culture"
+    },
+    {
+      "id": "412497",
+      "title": "[대구] 백설공주",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2026-12-29",
+      "end_date": "2027-02-14",
+      "region": "대구광역시",
+      "city": "중구",
+      "place": "동아백화점 아트홀",
       "source": "culture"
     },
     {
@@ -3799,18 +3919,6 @@
       "source": "culture"
     },
     {
-      "id": "412780",
-      "title": "청소년 진로 체험극, 꿈 복사 버그",
-      "type": "연극",
-      "service_type": "공연",
-      "start_date": "2026-12-11",
-      "end_date": "2027-02-26",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "시윤아트홀",
-      "source": "culture"
-    },
-    {
       "id": "407891",
       "title": "온 스크린, 오프 스크린",
       "type": "전시",
@@ -3976,18 +4084,6 @@
       "region": "서울특별시",
       "city": "중구",
       "place": "서울시립미술관",
-      "source": "culture"
-    },
-    {
-      "id": "412070",
-      "title": "한·중 수교 35주년 기념 특별전 《수묵, 전통을 넘어 동시대로》",
-      "type": "전시",
-      "service_type": "전시",
-      "start_date": "2026-12-02",
-      "end_date": "2027-02-28",
-      "region": "광주광역시",
-      "city": "북구",
-      "place": "광주시립미술관",
       "source": "culture"
     },
     {
@@ -4408,30 +4504,6 @@
       "region": "부산광역시",
       "city": "사하구",
       "place": "부산현대미술관",
-      "source": "culture"
-    },
-    {
-      "id": "411293",
-      "title": "[대학로] WBB : We Borrowed Brokenness",
-      "type": "연극",
-      "service_type": "공연",
-      "start_date": "2026-12-11",
-      "end_date": "2027-03-07",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "링크더스페이스(LINK THE SPACE)",
-      "source": "culture"
-    },
-    {
-      "id": "410961",
-      "title": "인간실격 : 사양 편",
-      "type": "뮤지컬/오페라",
-      "service_type": "공연",
-      "start_date": "2026-12-11",
-      "end_date": "2027-03-07",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "예스24 스테이지 3관",
       "source": "culture"
     },
     {
@@ -4891,462 +4963,6 @@
       "source": "culture"
     },
     {
-      "id": "414874",
-      "title": "고암이응노생가기념관 소장품 기획전시 《보는 것, 그리는 것》",
-      "type": "전시",
-      "service_type": "전시",
-      "start_date": "2026-12-29",
-      "end_date": "2027-04-18",
-      "region": "충청남도",
-      "city": "홍성군",
-      "place": "고암 이응노생가기념관",
-      "source": "culture"
-    },
-    {
-      "id": "411767",
-      "title": "2026 성동문화재단 송년콘서트: 고마웠어, 올해도!",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "성동구",
-      "place": "소월아트홀(성동문화회관)",
-      "source": "culture"
-    },
-    {
-      "id": "410494",
-      "title": "DSAC 문화나눔 프로젝트, 2026 아모르 콘서트 : DK(디셈버)",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "대구광역시",
-      "city": "달서구",
-      "place": "웃는얼굴아트센터",
-      "source": "culture"
-    },
-    {
-      "id": "410115",
-      "title": "KNCO와 함께하는 세종예술의전당 송년음악회: JUST BESIDE",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "세종특별자치시",
-      "city": "세종시",
-      "place": "세종예술의전당 대공연장",
-      "source": "culture"
-    },
-    {
-      "id": "415077",
-      "title": "PLAY & GROW 특강형 대담 AI시대, 예술교육의 힘",
-      "type": "교육/체험",
-      "service_type": "교육/체험",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "중랑구",
-      "place": "중랑청소년문화예술창작 2센터 멀티랩 A",
-      "source": "culture"
-    },
-    {
-      "id": "411191",
-      "title": "[고양] 조수미 세계무대 데뷔 40주년 기념공연: Continuum",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "경기도",
-      "city": "고양시",
-      "place": "고양아람누리 아람극장",
-      "source": "culture"
-    },
-    {
-      "id": "415188",
-      "title": "[대구] 김민희 플루트 독주회: The Art of Flute",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "대구광역시",
-      "city": "중구",
-      "place": "대구콘서트하우스",
-      "source": "culture"
-    },
-    {
-      "id": "411805",
-      "title": "[대구] 수성르네상스 프로젝트, 젊은 예술가 리사이틀 Ⅷ. 베이시스트 이기욱 리사이틀",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "대구광역시",
-      "city": "수성구",
-      "place": "수성아트피아",
-      "source": "culture"
-    },
-    {
-      "id": "413904",
-      "title": "[부산] 바리톤 윤오건 독창회: 슈베르트 겨울 나그네",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "부산광역시",
-      "city": "남구",
-      "place": "부산문화회관 챔버홀",
-      "source": "culture"
-    },
-    {
-      "id": "410916",
-      "title": "[부산] 호두까기인형",
-      "type": "무용/발레",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "부산광역시",
-      "city": "해운대구",
-      "place": "(재)영화의전당 하늘연극장",
-      "source": "culture"
-    },
-    {
-      "id": "412476",
-      "title": "[성남] 권마리 & 김화정 피아노 듀오 리사이틀",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "경기도",
-      "city": "성남시",
-      "place": "성남아트센터 앙상블씨어터",
-      "source": "culture"
-    },
-    {
-      "id": "412646",
-      "title": "[수원] 경기공연예술어워즈 대상작 앙코르 공연 <신아위 : ORDER IN CHAOS>",
-      "type": "무용/발레",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "경기도",
-      "city": "수원시",
-      "place": "경기아트센터",
-      "source": "culture"
-    },
-    {
-      "id": "413713",
-      "title": "[시흥] 시흥시음악협회와 시흥타임즈가 함께하는 송년자선음악회, 하모니 오브 러브",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "경기도",
-      "city": "시흥시",
-      "place": "시흥시청 늠내홀",
-      "source": "culture"
-    },
-    {
-      "id": "410986",
-      "title": "[여주] 웅산 데뷔 30주년 콘서트: Here’s To Life",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "경기도",
-      "city": "여주시",
-      "place": "세종국악당",
-      "source": "culture"
-    },
-    {
-      "id": "410343",
-      "title": "[울산] 예술의 전당 SAC on Screen: 리오 쿠오크만, 선우예권 & 홍콩필하모닉오케스트라 (영상화)",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "울산광역시",
-      "city": "북구",
-      "place": "울산북구문화예술회관 공연장",
-      "source": "culture"
-    },
-    {
-      "id": "413892",
-      "title": "[인천] 송도센트럴오케스트라 창단 10주년 기념음악회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "인천광역시",
-      "city": "부평구",
-      "place": "부평아트센터 해누리극장",
-      "source": "culture"
-    },
-    {
-      "id": "413711",
-      "title": "[포항] 김현철 x 이상민 서울재즈 스탠다드 Winter Drive",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "경상북도",
-      "city": "포항시",
-      "place": "오브레멘 [포항] 오브레멘 백야드",
-      "source": "culture"
-    },
-    {
-      "id": "415010",
-      "title": "故 윤윤석 20주기 헌정공연 <소리를 잇다> 知音之交",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "국립국악원 우면당",
-      "source": "culture"
-    },
-    {
-      "id": "411041",
-      "title": "김정은 피아노 독주회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "예술의전당 [서울] IBK기업은행챔버홀",
-      "source": "culture"
-    },
-    {
-      "id": "414030",
-      "title": "김혜림 바이올린 리사이틀",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "강남구",
-      "place": "스튜디오 바이탈 바이브",
-      "source": "culture"
-    },
-    {
-      "id": "410123",
-      "title": "뮤지컬 소현, 새벽을 연 자",
-      "type": "뮤지컬/오페라",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "강남구",
-      "place": "백암아트홀",
-      "source": "culture"
-    },
-    {
-      "id": "405809",
-      "title": "바리톤 정 경 리사이틀 <Anti-Aging>",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "세종문화회관 세종체임버홀",
-      "source": "culture"
-    },
-    {
-      "id": "411528",
-      "title": "송영민 피아노 독주회: Canatabile Series Ⅳ",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "예술의전당 [서울] 리사이틀홀",
-      "source": "culture"
-    },
-    {
-      "id": "410502",
-      "title": "아듀 콘서트 with 포어스트만 콰르텟 x 백윤학",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "강남구",
-      "place": "거암아트홀",
-      "source": "culture"
-    },
-    {
-      "id": "412674",
-      "title": "월간 피오레 12월, 서민수 아마추어 피아니스",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "피오레아트앤엔터(피오레움) 공연장",
-      "source": "culture"
-    },
-    {
-      "id": "414966",
-      "title": "제1회 STA 서울연극대상",
-      "type": "연극",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "성북구",
-      "place": "서울연극창작센터",
-      "source": "culture"
-    },
-    {
-      "id": "412526",
-      "title": "제2회 대한민국전통예인협회 정기연주, 잇다: 續",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "서울돈화문국악당",
-      "source": "culture"
-    },
-    {
-      "id": "413330",
-      "title": "제2회 유니세프 후원자 합창단 정기연주회: CARITAS",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "강북구",
-      "place": "꿈의숲아트센터 콘서트홀",
-      "source": "culture"
-    },
-    {
-      "id": "411887",
-      "title": "제833회 KBS교향악단 정기연주회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "예술의전당 [서울] 콘서트홀",
-      "source": "culture"
-    },
-    {
-      "id": "413174",
-      "title": "천필우 피아노 독주회 - 클라라 슈만·로베르트 슈만·브람스",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "예술의전당 [서울] 인춘아트홀",
-      "source": "culture"
-    },
-    {
-      "id": "410184",
-      "title": "칸타빌레 클래식 기획연주회 33, 앙상블 결 송년음악회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "칸타빌레 클래식 아트홀",
-      "source": "culture"
-    },
-    {
-      "id": "413531",
-      "title": "클라리네티스트 이한나 & 피아니스트 정은송, 우리에게 익숙한 음악, 조금은 새로운 이야기",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "마포구",
-      "place": "콘서트홀 나누",
-      "source": "culture"
-    },
-    {
-      "id": "415088",
-      "title": "한국영상자료원 영화상영 <아파트 열쇠를 빌려드립니다 (4K)>",
-      "type": "교육/체험",
-      "service_type": "교육/체험",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "",
-      "place": "",
-      "source": "culture"
-    },
-    {
-      "id": "415087",
-      "title": "한국영상자료원 영화상영 <해리가 샐리를 만났을 때 (4K)>",
-      "type": "교육/체험",
-      "service_type": "교육/체험",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "region": "서울특별시",
-      "city": "",
-      "place": "",
-      "source": "culture"
-    },
-    {
-      "id": "411770",
-      "title": "창작뮤지컬 드리머스",
-      "type": "뮤지컬/오페라",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-31",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "세종문화회관 세종M씨어터",
-      "source": "culture"
-    },
-    {
-      "id": "410290",
-      "title": "제2회 N뮤즈페스티벌, NEW 보이체크",
-      "type": "연극",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2027-01-03",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "나인진홀",
-      "source": "culture"
-    },
-    {
-      "id": "411357",
-      "title": "너 하나만 보여",
-      "type": "뮤지컬/오페라",
-      "service_type": "공연",
-      "start_date": "2026-12-30",
-      "end_date": "2027-01-10",
-      "region": "서울특별시",
-      "city": "종로구",
-      "place": "R&J씨어터(구. 연진아트홀)",
-      "source": "culture"
-    },
-    {
-      "id": "415121",
-      "title": "[UNAW Gallery} 문소정 개인전 <As Falling Takes Shape>",
-      "type": "전시",
-      "service_type": "전시",
-      "start_date": "2026-12-30",
-      "end_date": "2027-02-13",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "UNAW Gallery",
-      "source": "culture"
-    },
-    {
       "id": "414507",
       "title": "2026 김성수모던재즈트리오 with 김순영 Jazz tap",
       "type": "음악/콘서트",
@@ -5428,6 +5044,18 @@
       "region": "대전광역시",
       "city": "서구",
       "place": "대전예술의전당 아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "411979",
+      "title": "[부산] 무명전설 전국투어 콘서트 (앵콜)",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "region": "부산광역시",
+      "city": "해운대구",
+      "place": "벡스코 (BEXCO) 오디토리움",
       "source": "culture"
     },
     {
@@ -5611,18 +5239,6 @@
       "source": "culture"
     },
     {
-      "id": "411026",
-      "title": "장종선 클라리넷 독주회",
-      "type": "음악/콘서트",
-      "service_type": "공연",
-      "start_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "region": "서울특별시",
-      "city": "서초구",
-      "place": "예술의전당 [서울] 리사이틀홀",
-      "source": "culture"
-    },
-    {
       "id": "412218",
       "title": "제155회 강릉시립교향악단 정기연주회",
       "type": "음악/콘서트",
@@ -5644,6 +5260,18 @@
       "region": "서울특별시",
       "city": "종로구",
       "place": "더 씨어터",
+      "source": "culture"
+    },
+    {
+      "id": "411249",
+      "title": "Goodbye, Hello in NELL’S ROOM 2026",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-02",
+      "region": "서울특별시",
+      "city": "송파구",
+      "place": "잠실학생체육관 본관",
       "source": "culture"
     },
     {
@@ -5851,6 +5479,138 @@
       "source": "culture"
     },
     {
+      "id": "411782",
+      "title": "[광주] 조용필 ＆ 위대한탄생 콘서트",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "광주광역시",
+      "city": "서구",
+      "place": "김대중컨벤션센터 전시장",
+      "source": "culture"
+    },
+    {
+      "id": "410955",
+      "title": "[대전] 오즈의 마법사",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "대전광역시",
+      "city": "서구",
+      "place": "대전 서구 관저문예회관",
+      "source": "culture"
+    },
+    {
+      "id": "410957",
+      "title": "[대전] 지브리와 사랑에 빠지다 : 지브리 영화음악 콘서트 2027",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "대전광역시",
+      "city": "서구",
+      "place": "대전예술의전당 앙상블홀",
+      "source": "culture"
+    },
+    {
+      "id": "413901",
+      "title": "[서울 노원] 2027 AI로봇과 함께하는 사이언스 마술쇼",
+      "type": "기타",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "서울특별시",
+      "city": "노원구",
+      "place": "노원구민의전당(구. 노원구민회관)",
+      "source": "culture"
+    },
+    {
+      "id": "410709",
+      "title": "[서울] 지브리&디즈니 영화음악 FESTA (01.02)",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "서울특별시",
+      "city": "송파구",
+      "place": "롯데콘서트홀",
+      "source": "culture"
+    },
+    {
+      "id": "411549",
+      "title": "[순천] 호두까기 인형",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "전라남도",
+      "city": "순천시",
+      "place": "순천문화예술회관 대극장",
+      "source": "culture"
+    },
+    {
+      "id": "411346",
+      "title": "[양주] 어린이서커스",
+      "type": "기타",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "경기도",
+      "city": "양주시",
+      "place": "경기섬유종합지원센터 대강당",
+      "source": "culture"
+    },
+    {
+      "id": "411366",
+      "title": "[청주] 미녀와 야수",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "충청북도",
+      "city": "청주시",
+      "place": "청주아트홀 (구. 청주시민회관)",
+      "source": "culture"
+    },
+    {
+      "id": "410895",
+      "title": "[청주] 호두까기 인형",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "충청북도",
+      "city": "청주시",
+      "place": "청주예술의전당 대공연장",
+      "source": "culture"
+    },
+    {
+      "id": "411658",
+      "title": "[평택 남부] 신데렐라",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "경기도",
+      "city": "평택시",
+      "place": "평택남부문화예술회관",
+      "source": "culture"
+    },
+    {
+      "id": "414669",
+      "title": "실비아, 살다",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "region": "서울특별시",
+      "city": "강남구",
+      "place": "예림당아트홀",
+      "source": "culture"
+    },
+    {
       "id": "410951",
       "title": "조유리 바이올린 독주회: 베토벤 소나타 전곡 시리즈 Ⅲ",
       "type": "음악/콘서트",
@@ -5860,6 +5620,78 @@
       "region": "서울특별시",
       "city": "종로구",
       "place": "세종문화회관 세종체임버홀",
+      "source": "culture"
+    },
+    {
+      "id": "411547",
+      "title": "2027 라포엠 단독콘서트: LA POEM SYMPHONY",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "세종문화회관 세종대극장",
+      "source": "culture"
+    },
+    {
+      "id": "410956",
+      "title": "[부산] 겨울왕국 어린이 뮤지컬 렛잇고",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "region": "부산광역시",
+      "city": "동구",
+      "place": "부산시민회관 소극장",
+      "source": "culture"
+    },
+    {
+      "id": "411553",
+      "title": "[성남] 겨울왕국",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "region": "경기도",
+      "city": "성남시",
+      "place": "성남아트센터 앙상블씨어터",
+      "source": "culture"
+    },
+    {
+      "id": "411876",
+      "title": "[수원] 광화문 연가",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "region": "경기도",
+      "city": "수원시",
+      "place": "경기아트센터",
+      "source": "culture"
+    },
+    {
+      "id": "411166",
+      "title": "[울산] 백설공주",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "region": "울산광역시",
+      "city": "남구",
+      "place": "울산문화예술회관 소공연장",
+      "source": "culture"
+    },
+    {
+      "id": "413237",
+      "title": "인간실격",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-10",
+      "region": "서울특별시",
+      "city": "중구",
+      "place": "한국콘텐츠진흥원 CKL스테이지",
       "source": "culture"
     },
     {
@@ -5899,6 +5731,66 @@
       "source": "culture"
     },
     {
+      "id": "414450",
+      "title": "[울산] 백설공주",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-31",
+      "region": "울산광역시",
+      "city": "북구",
+      "place": "레미어린이극장 [울산진장]",
+      "source": "culture"
+    },
+    {
+      "id": "411087",
+      "title": "[수원] 사과가 쿵!",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-02-14",
+      "region": "경기도",
+      "city": "수원시",
+      "place": "KBS 수원아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "410965",
+      "title": "[서울] 건전지 엄마",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-02-28",
+      "region": "서울특별시",
+      "city": "서대문구",
+      "place": "이화여자대학교 영산극장",
+      "source": "culture"
+    },
+    {
+      "id": "413546",
+      "title": "[창원] 알라딘과 요술램프",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-02-28",
+      "region": "경상남도",
+      "city": "창원시",
+      "place": "창원과학체험관 다목적강당",
+      "source": "culture"
+    },
+    {
+      "id": "411172",
+      "title": "폭풍우 치는 밤에",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-02",
+      "end_date": "2027-07-03",
+      "region": "서울특별시",
+      "city": "송파구",
+      "place": "올림픽공원 뮤즈라이브",
+      "source": "culture"
+    },
+    {
       "id": "413417",
       "title": "토요명품",
       "type": "국악",
@@ -5935,6 +5827,30 @@
       "source": "culture"
     },
     {
+      "id": "412183",
+      "title": "[목포] 호두까기 인형",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "region": "전라남도",
+      "city": "목포시",
+      "place": "목포시민문화체육센터 소공연장",
+      "source": "culture"
+    },
+    {
+      "id": "414452",
+      "title": "[세종] 청혼",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "region": "세종특별자치시",
+      "city": "세종시",
+      "place": "비오케이아트센터(BOK아트센터) 다목적공연장",
+      "source": "culture"
+    },
+    {
       "id": "415208",
       "title": "《동행: 함께 살아가기 위해》 전시 연계프로그램 <작가와의 대화×신수와>",
       "type": "교육/체험",
@@ -5944,6 +5860,18 @@
       "region": "서울특별시",
       "city": "도봉구",
       "place": "",
+      "source": "culture"
+    },
+    {
+      "id": "413499",
+      "title": "타르튀프: 위선자의 몸",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-14",
+      "region": "서울특별시",
+      "city": "마포구",
+      "place": "서강대 메리홀 소극장",
       "source": "culture"
     },
     {
@@ -6055,6 +5983,18 @@
       "source": "culture"
     },
     {
+      "id": "415219",
+      "title": "고골의 검찰관",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-05",
+      "end_date": "2027-01-10",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "드림시어터 [대학로]",
+      "source": "culture"
+    },
+    {
       "id": "415083",
       "title": "《내가 바라보는 대로》 展",
       "type": "전시",
@@ -6088,6 +6028,18 @@
       "region": "서울특별시",
       "city": "중구",
       "place": "국립극장 달오름극장",
+      "source": "culture"
+    },
+    {
+      "id": "415251",
+      "title": "2027 신년음악회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "예술의전당 [서울] 콘서트홀",
       "source": "culture"
     },
     {
@@ -6151,6 +6103,42 @@
       "source": "culture"
     },
     {
+      "id": "412662",
+      "title": "다이치",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-10",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "창작공간 BBB",
+      "source": "culture"
+    },
+    {
+      "id": "412542",
+      "title": "여름의 미래",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-10",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "소극장 혜화당(구. 까망소극장)",
+      "source": "culture"
+    },
+    {
+      "id": "413060",
+      "title": "[서울] 노인의 꿈",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-06",
+      "end_date": "2027-03-01",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "세종문화회관 세종M씨어터",
+      "source": "culture"
+    },
+    {
       "id": "414639",
       "title": "2027 누구나 클래식 with 경기필하모닉오케스트라 (1월)",
       "type": "음악/콘서트",
@@ -6187,6 +6175,18 @@
       "source": "culture"
     },
     {
+      "id": "415261",
+      "title": "김지은 귀국 첼로 독주회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "세종문화회관 세종체임버홀",
+      "source": "culture"
+    },
+    {
       "id": "412864",
       "title": "대전시립교향악단 마스터즈 시리즈 1, 신년음악회: 브람스 교향곡 제2번",
       "type": "음악/콘서트",
@@ -6199,6 +6199,18 @@
       "source": "culture"
     },
     {
+      "id": "413308",
+      "title": "시에나 스파이로 첫 내한공연",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "region": "서울특별시",
+      "city": "영등포구",
+      "place": "명화라이브홀",
+      "source": "culture"
+    },
+    {
       "id": "414002",
       "title": "플라멩코 굿판",
       "type": "무용/발레",
@@ -6208,6 +6220,42 @@
       "region": "서울특별시",
       "city": "강남구",
       "place": "국가무형유산전수교육관 민속극장풍류",
+      "source": "culture"
+    },
+    {
+      "id": "415180",
+      "title": "[대학로] 올모스트 메인",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-10",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "피카소소극장 1관",
+      "source": "culture"
+    },
+    {
+      "id": "415249",
+      "title": "평범한? 거짓말!",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-10",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "창조소극장 (구. 민아트홀)",
+      "source": "culture"
+    },
+    {
+      "id": "412692",
+      "title": "해수면 8천미터 지평선에서",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-17",
+      "region": "서울특별시",
+      "city": "성동구",
+      "place": "우란문화재단",
       "source": "culture"
     },
     {
@@ -6235,6 +6283,18 @@
       "source": "culture"
     },
     {
+      "id": "413709",
+      "title": "[전남광주] 나의 PS파트너",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-07",
+      "end_date": "2027-02-14",
+      "region": "광주광역시",
+      "city": "서구",
+      "place": "기분좋은극장 [상무지구]",
+      "source": "culture"
+    },
+    {
       "id": "412299",
       "title": "2027 선릉아트홀 제9회 전통예술 기획공연 [불휘기픈소리]",
       "type": "국악",
@@ -6244,6 +6304,42 @@
       "region": "서울특별시",
       "city": "강남구",
       "place": "선릉아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "413858",
+      "title": "[부산] 보잉보잉",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-07",
+      "end_date": "2027-03-14",
+      "region": "부산광역시",
+      "city": "중구",
+      "place": "BNK부산은행 조은극장 1관",
+      "source": "culture"
+    },
+    {
+      "id": "413538",
+      "title": "[청주] 시그널",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-07",
+      "end_date": "2027-04-25",
+      "region": "충청북도",
+      "city": "청주시",
+      "place": "소명아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "412809",
+      "title": "2027 도암 신년음악회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "서울아트센터 도암",
       "source": "culture"
     },
     {
@@ -6283,6 +6379,18 @@
       "source": "culture"
     },
     {
+      "id": "413507",
+      "title": "바리톤 안환 독창회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "region": "서울특별시",
+      "city": "서대문구",
+      "place": "금호아트홀 연세",
+      "source": "culture"
+    },
+    {
       "id": "410657",
       "title": "정채은 바이올린 독주회 From Bohemia to Broadway (보헤미아에서 브로드웨이로)",
       "type": "음악/콘서트",
@@ -6295,6 +6403,42 @@
       "source": "culture"
     },
     {
+      "id": "415237",
+      "title": "[부산] 타르튀프",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-09",
+      "region": "부산광역시",
+      "city": "동구",
+      "place": "일터 소극장",
+      "source": "culture"
+    },
+    {
+      "id": "414446",
+      "title": "[영덕] 당신이 좋아",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-09",
+      "region": "경상북도",
+      "city": "영덕군",
+      "place": "예주문화예술회관",
+      "source": "culture"
+    },
+    {
+      "id": "414133",
+      "title": "[전남 광주] 홍련 Red Lotus",
+      "type": "무용/발레",
+      "service_type": "공연",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-09",
+      "region": "광주광역시",
+      "city": "동구",
+      "place": "국립아시아문화전당 극장1",
+      "source": "culture"
+    },
+    {
       "id": "413983",
       "title": "명창 박정욱 <철물이굿>",
       "type": "국악",
@@ -6304,6 +6448,42 @@
       "region": "서울특별시",
       "city": "중구",
       "place": "국립정동극장",
+      "source": "culture"
+    },
+    {
+      "id": "413328",
+      "title": "[경기 광주] 그려? 왜 그려?",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-10",
+      "region": "경기도",
+      "city": "광주시",
+      "place": "청석에듀씨어터",
+      "source": "culture"
+    },
+    {
+      "id": "412783",
+      "title": "오페라 표해",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-10",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "아르코예술극장 대극장",
+      "source": "culture"
+    },
+    {
+      "id": "412849",
+      "title": "[대학로] 귀신이 산다",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-31",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "서연아트홀(구. 인아소극장)",
       "source": "culture"
     },
     {
@@ -6376,6 +6556,18 @@
       "region": "부산광역시",
       "city": "부산진구",
       "place": "부산콘서트홀",
+      "source": "culture"
+    },
+    {
+      "id": "413275",
+      "title": "[서울 마포] 신카이 마코토 하이라이트 필름콘서트",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "region": "서울특별시",
+      "city": "마포구",
+      "place": "마포아트센터 아트홀맥",
       "source": "culture"
     },
     {
@@ -6487,6 +6679,30 @@
       "source": "culture"
     },
     {
+      "id": "413037",
+      "title": "[대학로] 헌팅포차",
+      "type": "연극",
+      "service_type": "공연",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-17",
+      "region": "서울특별시",
+      "city": "종로구",
+      "place": "소극장공유(구. 키작은소나무극장)",
+      "source": "culture"
+    },
+    {
+      "id": "413260",
+      "title": "[서울] 하트방구",
+      "type": "뮤지컬/오페라",
+      "service_type": "공연",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-31",
+      "region": "서울특별시",
+      "city": "서대문구",
+      "place": "북아현아트홀",
+      "source": "culture"
+    },
+    {
       "id": "413254",
       "title": "[부산 해운대] 지브리를 품은 클래식: 마음을 잇는 음악",
       "type": "음악/콘서트",
@@ -6580,6 +6796,18 @@
       "region": "인천광역시",
       "city": "연수구",
       "place": "아트센터 인천 콘서트홀",
+      "source": "culture"
+    },
+    {
+      "id": "413296",
+      "title": "칼라치 콰르텟",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "예술의전당 [서울]",
       "source": "culture"
     },
     {
@@ -6823,6 +7051,18 @@
       "source": "culture"
     },
     {
+      "id": "415211",
+      "title": "제227회 포항시립교향악단 정기연주회: 신년 음악회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "region": "경상북도",
+      "city": "포항시",
+      "place": "포항문화예술회관 대공연장",
+      "source": "culture"
+    },
+    {
       "id": "414388",
       "title": "청주시립교향악단 <2027 신년음악회-찬란한 비상>",
       "type": "음악/콘서트",
@@ -6880,6 +7120,18 @@
       "region": "서울특별시",
       "city": "강북구",
       "place": "강북문화예술회관",
+      "source": "culture"
+    },
+    {
+      "id": "415209",
+      "title": "곁에 두는 음악 Series 43. 정태민 피아노 독주회: 피아노, 한입씩",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "음악의집",
       "source": "culture"
     },
     {
@@ -7024,6 +7276,18 @@
       "region": "경기도",
       "city": "성남시",
       "place": "성남아트센터 앙상블씨어터",
+      "source": "culture"
+    },
+    {
+      "id": "415179",
+      "title": "[성남] 제2회 우리들합창단 정기연주회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "region": "경기도",
+      "city": "성남시",
+      "place": "성남아트센터 콘서트홀",
       "source": "culture"
     },
     {
@@ -7675,6 +7939,18 @@
       "source": "culture"
     },
     {
+      "id": "415260",
+      "title": "곽서란 귀국 바순 독주회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "region": "서울특별시",
+      "city": "서초구",
+      "place": "예술의전당 [서울] 리사이틀홀",
+      "source": "culture"
+    },
+    {
       "id": "413615",
       "title": "박지현 귀국 바이올린 독주회",
       "type": "음악/콘서트",
@@ -7687,6 +7963,18 @@
       "source": "culture"
     },
     {
+      "id": "415220",
+      "title": "선데이콘서트, 엘림 리사이틀 시리즈: 정찬연 피아노 독주회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "region": "인천광역시",
+      "city": "서해구",
+      "place": "엘림아트센터 엘림홀",
+      "source": "culture"
+    },
+    {
       "id": "414897",
       "title": "제2회 앙상블 아리스 정기연주회",
       "type": "음악/콘서트",
@@ -7696,6 +7984,18 @@
       "region": "서울특별시",
       "city": "서초구",
       "place": "예술의전당 [서울] 인춘아트홀",
+      "source": "culture"
+    },
+    {
+      "id": "415256",
+      "title": "제9회 하늘소리색소폰오케스트라 창단 10주년 기념 정기연주회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "region": "경기도",
+      "city": "고양시",
+      "place": "고양아람누리 아람음악당",
       "source": "culture"
     },
     {
@@ -7720,6 +8020,18 @@
       "region": "서울특별시",
       "city": "종로구",
       "place": "세종문화회관 세종체임버홀",
+      "source": "culture"
+    },
+    {
+      "id": "415226",
+      "title": "[부산] 제637회 부산시립교향악단 정기연주회",
+      "type": "음악/콘서트",
+      "service_type": "공연",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "region": "부산광역시",
+      "city": "부산진구",
+      "place": "부산콘서트홀",
       "source": "culture"
     },
     {
